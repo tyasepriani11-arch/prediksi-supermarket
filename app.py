@@ -24,7 +24,7 @@ st.write("Aplikasi Machine Learning menggunakan Random Forest Regression")
 # Membaca dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("Supermarket Sales Cleaned (1).csv")
+    return pd.read_csv("supermarket_sales_cleaned.csv")
 
 # Membuat model
 @st.cache_resource
